@@ -1,0 +1,366 @@
+.app-shell {
+  position: relative;
+  width: min(100%, 1180px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 92px 64px 140px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(99, 126, 170, .22);
+}
+
+.hero__copy h1 {
+  margin: 0 0 12px;
+  font-size: clamp(3.2rem, 7vw, 5.2rem);
+  line-height: .95;
+  letter-spacing: -2px;
+}
+
+.hero__copy p {
+  margin: 0;
+  color: #98a4bd;
+  font-size: clamp(1.35rem, 3vw, 2.15rem);
+  letter-spacing: .2px;
+}
+
+.settings-button {
+  position: absolute;
+  z-index: 3;
+  top: 92px;
+  right: 64px;
+  display: grid;
+  width: 88px;
+  height: 88px;
+  place-items: center;
+  margin: 0;
+  border: 1px solid rgba(126, 143, 191, .38);
+  border-radius: 31px;
+  background: linear-gradient(145deg, #312b62, #1c2347);
+  box-shadow: 0 15px 32px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .08);
+  color: #fff;
+}
+
+.settings-button svg {
+  width: 48px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.search-panel {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 94px;
+  margin-top: 55px;
+  padding: 0 39px;
+  border: 1px solid rgba(105, 140, 191, .34);
+  border-radius: 32px;
+  background: rgba(28, 43, 73, .78);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .025);
+}
+
+.search-panel svg {
+  width: 43px;
+  margin-right: 25px;
+  fill: none;
+  stroke: #bdc9dc;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.search-panel input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 2rem;
+}
+
+.search-panel input::placeholder {
+  color: #98a6c0;
+  opacity: 1;
+}
+
+.filters {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 26px;
+  margin-top: 30px;
+}
+
+.filter-button {
+  height: 84px;
+  padding: 0 43px;
+  border: 1px solid rgba(100, 126, 170, .32);
+  border-radius: 31px;
+  background: rgba(22, 35, 61, .78);
+  color: #f6f7fb;
+  font: inherit;
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: -.3px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .025);
+}
+
+.filter-button--filter {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 38px;
+}
+
+.filter-button--filter svg {
+  width: 38px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.filter-button--active {
+  border-color: #7c5de8;
+  background: linear-gradient(135deg, #6e50de, #8048e7);
+  box-shadow: 0 12px 25px rgba(96, 64, 203, .27);
+}
+
+.project-section {
+  position: relative;
+  z-index: 2;
+  margin-top: 96px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(2.4rem, 5vw, 3.1rem);
+  letter-spacing: -.7px;
+}
+
+.section-heading span {
+  color: #98a5bc;
+  font-size: 1.65rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 40px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-bottom: 16px;
+  scrollbar-width: thin;
+}
+
+.project-grid--games {
+  grid-auto-columns: calc((100% - 80px) / 3);
+}
+
+.project-grid--utilities {
+  grid-auto-columns: calc((100% - 40px) / 2);
+}
+
+.project-card {
+  min-width: 0;
+  padding: 0 0 26px;
+  overflow: hidden;
+  border: 1px solid rgba(104, 133, 177, .32);
+  border-radius: 37px;
+  background: linear-gradient(145deg, rgba(25, 40, 67, .96), rgba(19, 31, 55, .94));
+  box-shadow: 0 22px 40px rgba(2, 8, 23, .24), inset 0 1px 0 rgba(255, 255, 255, .025);
+}
+
+.project-card__preview {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+  background: #0f1a31;
+}
+
+.project-card h3 {
+  margin: 20px 24px 0;
+  font-size: 2.15rem;
+  letter-spacing: -.35px;
+}
+
+.project-card__placeholder {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  color: #6f819f;
+  font-size: 6rem;
+  font-weight: 700;
+}
+
+.decorative-orb {
+  position: absolute;
+  z-index: 0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.decorative-orb--top {
+  top: -174px;
+  right: -90px;
+  width: 468px;
+  height: 468px;
+  background:
+    radial-gradient(circle at 36% 27%, rgba(129, 176, 255, .9), transparent 31%),
+    linear-gradient(145deg, #4c75dc, #6844df);
+  box-shadow: 0 0 65px rgba(80, 91, 220, .25);
+}
+
+.decorative-orb--bottom {
+  bottom: -140px;
+  left: -150px;
+  width: 410px;
+  height: 410px;
+  background: linear-gradient(145deg, #6250df, #3f40bd);
+  box-shadow: 0 0 70px rgba(69, 64, 201, .2);
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 70px 40px 120px;
+  }
+
+  .settings-button {
+    top: 70px;
+    right: 40px;
+  }
+
+  .project-grid--games {
+    grid-auto-columns: 300px;
+  }
+
+  .project-grid--utilities {
+    grid-auto-columns: 306px;
+  }
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    padding: 52px 22px 100px;
+  }
+
+  .hero {
+    padding-bottom: 32px;
+  }
+
+  .hero__copy h1 {
+    font-size: 3.15rem;
+  }
+
+  .hero__copy p {
+    max-width: 300px;
+    font-size: 1.35rem;
+  }
+
+  .settings-button {
+    top: 52px;
+    right: 22px;
+    width: 68px;
+    height: 68px;
+    border-radius: 24px;
+  }
+
+  .settings-button svg {
+    width: 36px;
+  }
+
+  .search-panel {
+    height: 72px;
+    margin-top: 38px;
+    padding: 0 24px;
+    border-radius: 24px;
+  }
+
+  .search-panel svg {
+    width: 34px;
+    margin-right: 17px;
+  }
+
+  .search-panel input {
+    font-size: 1.35rem;
+  }
+
+  .filters {
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .filter-button {
+    flex: 0 0 auto;
+    height: 62px;
+    padding: 0 28px;
+    border-radius: 23px;
+    font-size: 1.35rem;
+  }
+
+  .filter-button--filter {
+    padding: 0 24px;
+  }
+
+  .filter-button--filter svg {
+    width: 30px;
+  }
+
+  .project-section {
+    margin-top: 72px;
+  }
+
+  .section-heading {
+    margin-bottom: 26px;
+  }
+
+  .section-heading h2 {
+    font-size: 2.35rem;
+  }
+
+  .section-heading span {
+    font-size: 1.15rem;
+  }
+
+  .project-grid,
+  .project-grid--games,
+  .project-grid--utilities {
+    grid-auto-columns: calc(100vw - 44px);
+    gap: 24px;
+  }
+
+  .project-card:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .project-card__preview {
+    height: 250px;
+  }
+
+  .project-card h3 {
+    font-size: 1.85rem;
+  }
+
+  .decorative-orb--top {
+    right: -250px;
+  }
+}
